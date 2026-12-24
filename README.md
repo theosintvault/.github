@@ -2,24 +2,24 @@
 
 **I investigate. I build tools for the work. I release them free.**
 
-The OSINT Vault site brings together public-record directories and tools I use for investigative work. Each tool has its own data handling and network behavior. Check its documentation before entering case material.
+I maintain public-record directories and build tools for investigative work. The projects below link to their source code and live pages.
 
 ## Main projects
 
-- [**The OSINT Grid**](https://github.com/theosintvault/osint-grid): Catalog of 3,694 public-record sources across federal, state, and district records. [Open the directory](https://theosintvault.io/osint-grid).
-- [**TELLTALE**](https://github.com/theosintvault/TELLTALE): Text-analysis application. [Open TELLTALE](https://theosintvault.io/telltale).
-- [**OMERTA**](https://github.com/theosintvault/OMERTA): Python engine for passive checks of usernames, domains, IP addresses, email domains, and phone-number format. [Open OMERTA](https://theosintvault.io/omerta).
-- [**CLOCKEDF12**](https://github.com/theosintvault/CLOCKEDF12): Chromium extension for user-initiated browser inspection and evidence capture.
-- [**VaultX**](https://github.com/theosintvault/VaultX): Python query-generation and entity-pivot toolkit.
+- [The OSINT Grid](https://github.com/theosintvault/osint-grid): 3,694 public-record source entries. [Open the directory](https://theosintvault.io/osint-grid).
+- [TELLTALE](https://github.com/theosintvault/TELLTALE): text-analysis application. [Open TELLTALE](https://theosintvault.io/telltale).
+- [OMERTA](https://github.com/theosintvault/OMERTA): passive checks for usernames, domains, IP addresses, email domains, and phone-number format. [Open OMERTA](https://theosintvault.io/omerta).
+- [CLOCKEDF12](https://github.com/theosintvault/CLOCKEDF12): Chromium extension for capturing and examining browser evidence.
+- [VaultX](https://github.com/theosintvault/VaultX): Python search-query and lookup code.
 
-## Other tools
+## Other projects
 
-- [Investigation Notebook](https://github.com/theosintvault/osint-investigation-notebook): Python text extraction and structuring utility. Document extraction is not implemented in the current code.
-- [Report Composer](https://github.com/theosintvault/osint-report-composer): Python report builder with JSON persistence and Markdown/text export.
-- [Google Dork Generator](https://github.com/theosintvault/google-dork-generator): Python search-query builder.
-- [Multi-Search Launcher](https://github.com/theosintvault/multi-search-launcher): Python asynchronous search launcher.
-- [OSINT Bookmarklet Library](https://github.com/theosintvault/osint-bookmarklet-library): JavaScript bookmarklet definitions and catalog code.
-- [VaultTrace IMEI](https://github.com/theosintvault/vaulttrace-imei): Python IMEI/TAC parser and lookup utility.
+- [Investigation Notebook](https://github.com/theosintvault/osint-investigation-notebook): extracts information from text files.
+- [Report Composer](https://github.com/theosintvault/osint-report-composer): builds JSON reports and exports Markdown or text.
+- [Google Dork Generator](https://github.com/theosintvault/google-dork-generator): builds search queries from operators and presets.
+- [Multi-Search Launcher](https://github.com/theosintvault/multi-search-launcher): sends queries to configured search engines.
+- [OSINT Bookmarklet Library](https://github.com/theosintvault/osint-bookmarklet-library): JavaScript bookmarklets for inspecting the page open in your browser.
+- [VaultTrace IMEI](https://github.com/theosintvault/vaulttrace-imei): parses IMEIs and looks up TAC data.
 
 ## Links
 
